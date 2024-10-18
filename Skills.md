@@ -1,0 +1,5 @@
+-Data Analysis
+-Sales
+-Customer Relationship Management
+-Communication
+-Negotiation
